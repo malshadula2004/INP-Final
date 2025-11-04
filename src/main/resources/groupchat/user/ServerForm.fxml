@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="400.0" style="-fx-background-color: yellow;" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.groupchatapp.controller.ServerController">
+    <children>
+        <VBox layoutX="14.0" layoutY="14.0" prefHeight="572.0" prefWidth="372.0" spacing="10.0">
+            <children>
+                <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="372.0" spacing="10.0">
+                    <children>
+                        <VBox prefHeight="57.0" prefWidth="379.0" spacing="5.0">
+                            <children>
+                                <HBox alignment="CENTER_LEFT" prefHeight="31.0" prefWidth="353.0" spacing="10.0">
+                                    <children>
+                                        <Label text="Room Chat Server" textFill="#050f1b">
+                                            <font>
+                                                <Font name="System Bold" size="18.0" />
+                                            </font>
+                                        </Label>
+                                        <Button fx:id="stopServerBtn" onAction="#stopServer" prefHeight="31.0" prefWidth="194.0" style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-font-weight: bold;" text=" Server Stop" />
+                                    </children>
+                                </HBox>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+                <ScrollPane fx:id="scrollPane" prefHeight="373.0" prefWidth="372.0" vbarPolicy="ALWAYS">
+                    <content>
+                        <VBox fx:id="chatDisplay" spacing="10.0" />
+                    </content>
+                </ScrollPane>
+                <HBox alignment="CENTER" prefHeight="50.0" prefWidth="372.0" spacing="10.0">
+                    <children>
+                        <TextField fx:id="msgInput" prefHeight="35.0" prefWidth="280.0" promptText="Type your message here..." />
+                        <Button fx:id="sendBtn" onAction="#sendMsg" prefHeight="35.0" prefWidth="73.0" style="-fx-background-color: white; -fx-border-color: transparent;" text="send" />
+                    </children>
+                </HBox>
+                    <Label fx:id="clientCountLabel" text=" Clients: 0" textFill="#666666" />
+                  <Button fx:id="imageUpload" onAction="#imageUploadOnAction" prefHeight="35.0" prefWidth="35.0" style="-fx-background-color: transparent; -fx-border-color: transparent;" />
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>
